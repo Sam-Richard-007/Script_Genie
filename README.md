@@ -7,7 +7,7 @@
 
 Built by **[Sam Richard](https://github.com/Sam-Richard-007)**.
 
-Repository: **[github.com/Sam-Richard-007/Smart-GenAI-Powered-JMeter](https://github.com/Sam-Richard-007/Smart-GenAI-Powered-JMeter)**
+Repository: **[github.com/Sam-Richard-007/Script_Genie](https://github.com/Sam-Richard-007/Script_Genie)**
 
 ---
 
@@ -128,7 +128,7 @@ Configure via **Tools → ScriptGenie AI - Plugin → ⚙ AI Settings**.
 
 ### Steps
 1. Download `genai-jmeter-plugin-1.0.0-jmeter.jar` from the
-   [Releases page](https://github.com/Sam-Richard-007/Smart-GenAI-Powered-JMeter/releases).
+   [Releases page](https://github.com/Sam-Richard-007/Script_Genie/releases).
 2. Drop it into `<JMETER_HOME>/lib/ext/`.
 3. Restart JMeter.
 4. Open **Tools → ScriptGenie AI - Plugin** to configure your AI provider.
@@ -175,8 +175,8 @@ Pick one (or all) of:
 ## Building From Source
 
 ```bash
-git clone https://github.com/Sam-Richard-007/Smart-GenAI-Powered-JMeter
-cd Smart-GenAI-Powered-JMeter
+git clone https://github.com/Sam-Richard-007/Script_Genie
+cd Script_Genie
 mvn package -DskipTests
 # Output: target/genai-jmeter-plugin-1.0.0-jmeter.jar (the fat JAR to deploy)
 ```
@@ -244,7 +244,7 @@ automatically under `Add → Listeners`.
 ## Contributing
 
 Issues and pull requests welcome at:
-**[github.com/Sam-Richard-007/Smart-GenAI-Powered-JMeter](https://github.com/Sam-Richard-007/Smart-GenAI-Powered-JMeter)**
+**[github.com/Sam-Richard-007/Script_Genie](https://github.com/Sam-Richard-007/Script_Genie)**
 
 When reporting a bug, please include:
 - JMeter version
