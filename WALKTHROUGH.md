@@ -1,12 +1,5 @@
 # ScriptGenie AI — End-to-End Walkthrough
 
-> A guided tour of every feature. Paste this into Microsoft Word (it imports cleanly from
-> Markdown via **File → Open → walkthrough.md**, or via Pandoc:
-> `pandoc WALKTHROUGH.md -o ScriptGenie-AI-Walkthrough.docx`).
->
-> Each `[SCREENSHOT: ...]` placeholder is where to drop an image. Capture the suggested
-> screen, then in Word replace the placeholder text with the image (`Insert → Pictures`).
-
 **Plugin version:** 1.0.0
 **Author:** Sam Richard — [github.com/Sam-Richard-007](https://github.com/Sam-Richard-007)
 **Repository:** [github.com/Sam-Richard-007/Smart-GenAI-Powered-JMeter](https://github.com/Sam-Richard-007/Smart-GenAI-Powered-JMeter)
